@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adopt Me Calc Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator-card">
+        <div class="status-bar">
+            <span id="status-win">WIN</span>
+            <span id="status-fair" class="active">FAIR</span>
+            <span id="status-lose">LOSE</span>
+        </div>
+
+        <div class="value-header">
+            <div class="side-total" id="yourTotal">0</div>
+            <div class="center-labels">
+                <div class="labels">
+                    <span>YOUR OFFER</span>
+                    <span>THEIR OFFER</span>
+                </div>
+                <div class="balance-bar">
+                    <div id="indicator" class="indicator"></div>
+                </div>
+            </div>
+            <div class="side-total" id="theirTotal">0</div>
+        </div>
+
+        <div class="grid-container">
+            <div class="grid" id="yourGrid">
+                <div class="slot add-btn" onclick="openMenu('you')">+</div>
+                <div class="slot"></div><div class="slot"></div>
+                <div class="slot"></div><div class="slot"></div>
+                <div class="slot"></div><div class="slot"></div>
+                <div class="slot"></div><div class="slot"></div>
+            </div>
+
+            <div class="vs-label">0</div>
+
+            <div class="grid" id="theirGrid">
+                <div class="slot add-btn" onclick="openMenu('them')">+</div>
+                <div class="slot"></div><div class="slot"></div>
+                <div class="slot"></div><div class="slot"></div>
+                <div class="slot"></div><div class="slot"></div>
+                <div class="slot"></div><div class="slot"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="petMenu" class="modal">
+        <div class="modal-content">
+            <h3>Select a Pet</h3>
+            <div id="petOptions"></div>
+            <button onclick="closeMenu()">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
